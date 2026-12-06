@@ -1,0 +1,74 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+@theme {
+  --font-brand: "PlusJakartaSans-Bold";
+  --text-brand-wordmark: 56px;
+  --tracking-brand-wordmark: -0.06em;
+}
+
+:root {
+  --roam-background: #ffffff;
+  --roam-surface: #f4f5f7;
+  --roam-surface-strong: #e5e7eb;
+  --roam-ink: #0b0b1a;
+  --roam-muted: #6b7280;
+  --roam-border: #e5e7eb;
+  --roam-accent: #ffc629;
+  --roam-accent-ink: #0b0b1a;
+  --roam-pink: #fee1e9;
+  --roam-purple: #c9b4ff;
+  --roam-glass: rgba(255, 255, 255, 0.7);
+  --roam-overlay: rgba(11, 11, 26, 0.48);
+  --roam-danger: #c9343f;
+  --roam-success: #16825d;
+  --roam-space-1: 4px;
+  --roam-space-2: 8px;
+  --roam-space-3: 12px;
+  --roam-space-4: 16px;
+  --roam-space-5: 20px;
+  --roam-space-6: 24px;
+  --roam-space-8: 32px;
+  --roam-space-10: 40px;
+  --roam-space-12: 48px;
+  --roam-radius-sm: 8px;
+  --roam-radius-md: 12px;
+  --roam-radius-lg: 16px;
+  --roam-radius-xl: 24px;
+  --roam-radius-full: 9999px;
+}
+
+@theme {
+  --color-roam-background: var(--roam-background);
+  --color-roam-surface: var(--roam-surface);
+  --color-roam-surface-strong: var(--roam-surface-strong);
+  --color-roam-ink: var(--roam-ink);
+  --color-roam-muted: var(--roam-muted);
+  --color-roam-border: var(--roam-border);
+  --color-roam-accent: var(--roam-accent);
+  --color-roam-accent-ink: var(--roam-accent-ink);
+  --color-roam-pink: var(--roam-pink);
+  --color-roam-purple: var(--roam-purple);
+  --color-roam-glass: var(--roam-glass);
+  --color-roam-overlay: var(--roam-overlay);
+  --color-roam-danger: var(--roam-danger);
+  --color-roam-success: var(--roam-success);
+  --spacing-roam-1: var(--roam-space-1);
+  --spacing-roam-2: var(--roam-space-2);
+  --spacing-roam-3: var(--roam-space-3);
+  --spacing-roam-4: var(--roam-space-4);
+  --spacing-roam-5: var(--roam-space-5);
+  --spacing-roam-6: var(--roam-space-6);
+  --spacing-roam-8: var(--roam-space-8);
+  --spacing-roam-10: var(--roam-space-10);
+  --spacing-roam-12: var(--roam-space-12);
+  --radius-roam-sm: var(--roam-radius-sm);
+  --radius-roam-md: var(--roam-radius-md);
+  --radius-roam-lg: var(--roam-radius-lg);
+  --radius-roam-xl: var(--roam-radius-xl);
+  --radius-roam-full: var(--roam-radius-full);
+  --font-roam: "PlusJakartaSans";
+}
